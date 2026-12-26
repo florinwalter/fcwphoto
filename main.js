@@ -1,6 +1,6 @@
 // Renders the photo column from PHOTOS (photos.js) and runs a minimal lightbox.
 
-const src = (p) => `https://www.flickr.com/photo_download.gne?id=${p.id}&secret=${p.secret}&size=l&source=photoPageEngagement`;
+const src = (p) => `https://live.staticflickr.com/${p.server || 65535}/${p.id}_${p.secret}_b.jpg`;
 const page = (p) => `https://www.flickr.com/photos/flello/${p.id}`;
 
 const PHOTOS = PHOTO_SETS[document.body.dataset.set] || [];
